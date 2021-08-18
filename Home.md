@@ -1,10 +1,11 @@
 # Bienvenido a la wiki oracle-sql!
 
 * DDL, DML y DCL
+* [Tipos de dato](Tipos_dato)
 * [Útiles](Útiles) (dual, limitar, ...)
 * [Funciones](Funciones) (numéricas, fechas y cadenas)
 * [Funciones Nulos](Funciones_nulos)
 * [Conversiones](Conversiones) (numéricas, fechas y cadenas)
 * [Joins](Joins)
 * [Subconsultas](Subconsultas)
-* [Operadores de Conjunto](Operadores de Conjunto) (Unionl, intersect, minus)
+* [Operadores de Conjunto](Operadores_de_conjunto) (Unionl, intersect, minus)

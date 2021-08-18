@@ -11,7 +11,7 @@
 * trunc() : corta el numero
 * mod()   : residuo 
 
-## Funciones de fechas
+## Funciones de fechas (date)
 * (fecha) + N , (fecha) - N : suma o resta días donde N es el número de días
 * months_between() : calcula la diferencia en meses de dos fechas
 * add_monts() : suma meses a una fecha

@@ -6,5 +6,5 @@
 * [Funciones Nulos](Funciones Nulos)
 * [Conversiones](Conversiones) (numéricas, fechas y cadenas)
 * [Joins](Joins)
-* [Subconsutlas](Subconsutlas)
+* [Subconsultas](Subconsultas)
 * [Operadores de Conjunto](Operadores de Conjunto) (Unionl, intersect, minus)

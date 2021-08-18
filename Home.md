@@ -5,6 +5,7 @@
 * [Útiles](Útiles) (dual, limitar, ...)
 * [Funciones](Funciones) (numéricas, fechas y cadenas)
 * [Funciones Nulos](Funciones_nulos)
+* [Condicionales](Condicionales)
 * [Conversiones](Conversiones) (numéricas, fechas y cadenas)
 * [Joins](Joins)
 * [Subconsultas](Subconsultas)

@@ -1,6 +1,6 @@
 # Bienvenido a la wiki oracle-sql!
 
-* DDL, DML y DCL
+* [DDL_DML_DCL](DDL_DML_DCL)
 * [Tipos de dato](Tipos_dato)
 * [Útiles](Útiles) (dual, limitar, ...)
 * [Funciones](Funciones) (numéricas, fechas y cadenas)

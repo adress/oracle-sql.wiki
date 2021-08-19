@@ -11,3 +11,7 @@
 * [Joins](Joins)
 * [Subconsultas](Subconsultas)
 * [Operadores de Conjunto](Operadores_de_conjunto) (Unionl, intersect, minus)
+
+# PL-SQL
+
+* [Básico](Basico) Bloques anónimos, variables, constantes.
